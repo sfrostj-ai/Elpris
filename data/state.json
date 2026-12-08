@@ -18,9 +18,15 @@
   "tomorrow:2026-12-06": "2026-12-05T13:15+01:00",
   "tomorrow:2026-12-07": "2026-12-06T13:10+01:00",
   "tomorrow:2026-12-08": "2026-12-07T13:27+01:00",
-  "tomorrow:2026-12-09": "2026-12-08T13:10+01:00"
+  "tomorrow:2026-12-09": "2026-12-08T13:10+01:00",
+  "cheapday:2026-12-13": "2026-12-08T14:57+01:00"
  },
  "log": [
+  {
+   "t": "2026-12-08T14:57+01:00",
+   "title": "Billig dag på vej",
+   "message": "Søndag 13/12 ser ud til at blive ca. 23 % billigere end ugens snit (gns. 1,77 kr/kWh)."
+  },
   {
    "t": "2026-12-08T13:10+01:00",
    "title": "Morgendagens billigste timer",
@@ -90,11 +96,6 @@
    "t": "2026-11-30T13:07+01:00",
    "title": "Morgendagens billigste timer",
    "message": "Kl. 03–06 · ca. 1,65 kr/kWh. Billigst kl. 05 (1,62 kr), dyrest kl. 17 (2,61 kr)."
-  },
-  {
-   "t": "2026-11-29T13:10+01:00",
-   "title": "Morgendagens billigste timer",
-   "message": "Kl. 02–05 · ca. 1,91 kr/kWh. Billigst kl. 04 (1,90 kr), dyrest kl. 17 (3,03 kr)."
   }
  ]
 }
