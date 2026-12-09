@@ -1,6 +1,5 @@
 {
  "sent": {
-  "tomorrow:2026-11-26": "2026-11-25T13:26+01:00",
   "tomorrow:2026-11-27": "2026-11-26T13:05+01:00",
   "tomorrow:2026-11-28": "2026-11-27T13:20+01:00",
   "tomorrow:2026-11-29": "2026-11-28T13:08+01:00",
@@ -19,9 +18,27 @@
   "tomorrow:2026-12-07": "2026-12-06T13:10+01:00",
   "tomorrow:2026-12-08": "2026-12-07T13:27+01:00",
   "tomorrow:2026-12-09": "2026-12-08T13:10+01:00",
-  "cheapday:2026-12-13": "2026-12-08T14:57+01:00"
+  "cheapday:2026-12-13": "2026-12-08T14:57+01:00",
+  "tomorrow:2026-12-10": "2026-12-09T13:55+01:00",
+  "cheapday:2026-12-15": "2026-12-09T13:55+01:00",
+  "cheapday:2026-12-16": "2026-12-09T13:55+01:00"
  },
  "log": [
+  {
+   "t": "2026-12-09T13:55+01:00",
+   "title": "Billig dag på vej",
+   "message": "Onsdag 16/12 ser ud til at blive ca. 24 % billigere end ugens snit (gns. 1,70 kr/kWh)."
+  },
+  {
+   "t": "2026-12-09T13:55+01:00",
+   "title": "Billig dag på vej",
+   "message": "Tirsdag 15/12 ser ud til at blive ca. 17 % billigere end ugens snit (gns. 1,86 kr/kWh)."
+  },
+  {
+   "t": "2026-12-09T13:55+01:00",
+   "title": "Morgendagens billigste timer",
+   "message": "Kl. 03–06 · ca. 1,59 kr/kWh. Billigst kl. 04 (1,56 kr), dyrest kl. 17 (2,57 kr)."
+  },
   {
    "t": "2026-12-08T14:57+01:00",
    "title": "Billig dag på vej",
@@ -81,21 +98,6 @@
    "t": "2026-12-01T14:28+01:00",
    "title": "Billig dag på vej",
    "message": "Tirsdag 8/12 ser ud til at blive ca. 16 % billigere end ugens snit (gns. 1,99 kr/kWh)."
-  },
-  {
-   "t": "2026-12-01T13:17+01:00",
-   "title": "Morgendagens billigste timer",
-   "message": "Kl. 02–05 · ca. 1,83 kr/kWh. Billigst kl. 03 (1,81 kr), dyrest kl. 19 (3,62 kr)."
-  },
-  {
-   "t": "2026-11-30T13:29+01:00",
-   "title": "Billig dag på vej",
-   "message": "Søndag 6/12 ser ud til at blive ca. 21 % billigere end ugens snit (gns. 1,75 kr/kWh)."
-  },
-  {
-   "t": "2026-11-30T13:07+01:00",
-   "title": "Morgendagens billigste timer",
-   "message": "Kl. 03–06 · ca. 1,65 kr/kWh. Billigst kl. 05 (1,62 kr), dyrest kl. 17 (2,61 kr)."
   }
  ]
 }
