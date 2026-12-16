@@ -1,7 +1,5 @@
 {
  "sent": {
-  "tomorrow:2026-12-03": "2026-12-02T14:25+01:00",
-  "cheapday:2026-12-09": "2026-12-02T14:25+01:00",
   "cheapday:2026-12-10": "2026-12-03T00:59+01:00",
   "tomorrow:2026-12-04": "2026-12-03T14:32+01:00",
   "tomorrow:2026-12-05": "2026-12-04T13:10+01:00",
@@ -22,9 +20,15 @@
   "tomorrow:2026-12-14": "2026-12-13T13:09+01:00",
   "cheapday:2026-12-20": "2026-12-13T13:25+01:00",
   "tomorrow:2026-12-15": "2026-12-14T13:47+01:00",
-  "tomorrow:2026-12-16": "2026-12-15T13:36+01:00"
+  "tomorrow:2026-12-16": "2026-12-15T13:36+01:00",
+  "tomorrow:2026-12-17": "2026-12-16T19:53+01:00"
  },
  "log": [
+  {
+   "t": "2026-12-16T19:53+01:00",
+   "title": "Morgendagens billigste timer",
+   "message": "Kl. 00–03 · ca. 1,35 kr/kWh. Billigst kl. 00 (1,32 kr), dyrest kl. 17 (2,79 kr)."
+  },
   {
    "t": "2026-12-15T13:36+01:00",
    "title": "Morgendagens billigste timer",
@@ -94,11 +98,6 @@
    "t": "2026-12-08T13:10+01:00",
    "title": "Morgendagens billigste timer",
    "message": "Kl. 03–06 · ca. 1,71 kr/kWh. Billigst kl. 04 (1,69 kr), dyrest kl. 17 (2,73 kr)."
-  },
-  {
-   "t": "2026-12-07T13:27+01:00",
-   "title": "Morgendagens billigste timer",
-   "message": "Kl. 00–03 · ca. 1,61 kr/kWh. Billigst kl. 01 (1,61 kr), dyrest kl. 18 (4,01 kr)."
   }
  ]
 }
