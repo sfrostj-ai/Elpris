@@ -17,9 +17,15 @@
   "tomorrow:2026-12-25": "2026-12-24T18:50+01:00",
   "tomorrow:2026-12-26": "2026-12-25T14:34+01:00",
   "tomorrow:2026-12-27": "2026-12-26T13:51+01:00",
-  "tomorrow:2026-12-28": "2026-12-27T18:27+01:00"
+  "tomorrow:2026-12-28": "2026-12-27T18:27+01:00",
+  "under:2026-12-27T21:00:00+01:00": "2026-12-27T21:36+01:00"
  },
  "log": [
+  {
+   "t": "2026-12-27T21:36+01:00",
+   "title": "Billig strøm nu: 0,59 kr/kWh",
+   "message": "Prisen er under 1,00 kr/kWh frem til kl. 17."
+  },
   {
    "t": "2026-12-27T18:27+01:00",
    "title": "Morgendagens billigste timer",
@@ -89,11 +95,6 @@
    "t": "2026-12-18T13:32+01:00",
    "title": "Morgendagens billigste timer",
    "message": "Kl. 03–06 · ca. 1,15 kr/kWh. Billigst kl. 05 (1,13 kr), dyrest kl. 17 (2,26 kr)."
-  },
-  {
-   "t": "2026-12-17T16:01+01:00",
-   "title": "Morgendagens billigste timer",
-   "message": "Kl. 03–06 · ca. 1,45 kr/kWh. Billigst kl. 03 (1,45 kr), dyrest kl. 18 (2,42 kr)."
   }
  ]
 }
